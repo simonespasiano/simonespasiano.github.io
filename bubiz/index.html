@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bubiz</title>
+<meta name="description" content="Quiz multigiocatore in tempo reale: l'host proietta le domande, i giocatori rispondono dal telefono con un PIN.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232340d8'/%3E%3Ctext x='32' y='46' font-size='40' font-family='Arial' font-weight='700' fill='%23fff' text-anchor='middle'%3E%3F%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<main id="app" aria-live="polite">
+  <section class="screen center"><p class="muted">Caricamento…</p></section>
+</main>
+<div id="toast" role="status"></div>
+<script src="vendor/peerjs.min.js"></script>
+<script src="vendor/qrcode.js"></script>
+<script src="quizzes.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
