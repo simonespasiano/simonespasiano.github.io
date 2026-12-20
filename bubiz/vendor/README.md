@@ -1,0 +1,2 @@
+- `firebase.js`: sottoinsieme del Firebase JS SDK 13.5.1 (app, auth, database), impacchettato con esbuild. Licenza Apache-2.0, https://github.com/firebase/firebase-js-sdk
+- `qrcode.js`: qrcode-generator 1.4.4 di Kazuhiko Arase, licenza MIT.

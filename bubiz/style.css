@@ -29,8 +29,8 @@ button{cursor:pointer}
 .hero{background:var(--brand);color:#fff;position:relative;overflow:hidden}
 .hero .muted{color:#c9d1ff}
 .hero::before,.hero::after{content:"";position:absolute;border-radius:50%;opacity:.9;pointer-events:none}
-.hero::before{width:46vmin;height:46vmin;background:var(--a2);right:-12vmin;top:-14vmin}
-.hero::after{width:30vmin;height:30vmin;background:var(--a0);left:-10vmin;bottom:-10vmin}
+.hero::before{width:46vmin;height:46vmin;background:var(--deco1,var(--a2));right:-12vmin;top:-14vmin}
+.hero::after{width:30vmin;height:30vmin;background:var(--deco2,var(--a0));left:-10vmin;bottom:-10vmin}
 .hero>*{position:relative;z-index:1}
 
 .logo{font-family:var(--display);font-weight:700;font-size:clamp(44px,9vw,92px);letter-spacing:-.01em;margin:0}
@@ -132,4 +132,18 @@ textarea.json{width:100%;min-height:200px;font:13px/1.4 ui-monospace,monospace;p
 #toast.on{opacity:1}
 dialog{border:0;border-radius:16px;padding:24px;max-width:min(92vw,640px);background:var(--card);color:var(--ink)}
 dialog::backdrop{background:rgba(10,12,30,.6)}
+/* Decorazioni dei temi */
+#deco{position:fixed;inset:0;pointer-events:none;z-index:5;overflow:hidden}
+#deco i{position:absolute;top:-8vh;display:block;opacity:.6;animation:fall linear infinite}
+#deco i svg{width:100%;height:100%;display:block}
+#deco.rise i{top:auto;bottom:-8vh;animation-name:rise;opacity:.6}
+@keyframes fall{0%{transform:translate(0,0) rotate(0)}50%{transform:translate(var(--sway),55vh) rotate(180deg)}100%{transform:translate(0,116vh) rotate(360deg)}}
+@keyframes rise{0%{transform:translate(0,0)}50%{transform:translate(var(--sway),-55vh)}100%{transform:translate(0,-116vh)}}
+.themes{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.themes button{border:2px solid rgba(255,255,255,.6);background:rgba(255,255,255,.12);color:#fff;border-radius:999px;padding:8px 14px;min-height:44px;font-weight:700}
+.themes button[aria-pressed=true]{background:#fff;color:var(--brand)}
+.setup{max-width:640px;text-align:left}
+.setup code{background:rgba(255,255,255,.18);padding:1px 6px;border-radius:6px}
+.who{display:flex;align-items:center;gap:8px;font-size:14px}
+@media(prefers-reduced-motion:reduce){#deco{display:none}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
